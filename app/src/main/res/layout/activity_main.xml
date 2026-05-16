@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D0D">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- APP TITLE -->
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RAKSHA KAVACH"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <!-- STREAK -->
+
+        <TextView
+            android:id="@+id/streakText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Safety Streak: 0 Days"
+            android:textColor="#00FF99"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp" />
+
+        <!-- TASK TITLE -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SELECT DAILY TASK"
+            android:textColor="#AAAAAA"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
+
+        <!-- SPINNER -->
+
+        <Spinner
+            android:id="@+id/taskSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#FFC107"
+            android:padding="10dp" />
+
+        <!-- PPE TEXT -->
+
+        <TextView
+            android:id="@+id/ppeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Required PPE will appear here"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+
+        <!-- SAFETY CHECKLIST -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SAFETY GEAR CHECKLIST"
+            android:textColor="#AAAAAA"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+
+        <!-- HELMET -->
+
+        <CheckBox
+            android:id="@+id/checkHelmet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Helmet"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:buttonTint="#FFC107" />
+
+        <!-- GLOVES -->
+
+        <CheckBox
+            android:id="@+id/checkGloves"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gloves"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:buttonTint="#FFC107" />
+
+        <!-- BOOTS -->
+
+        <CheckBox
+            android:id="@+id/checkBoots"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Boots"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:buttonTint="#FFC107" />
+
+        <!-- GOGGLES -->
+
+        <CheckBox
+            android:id="@+id/checkGoggles"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Goggles"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:buttonTint="#FFC107" />
+
+        <!-- CHECK RISK BUTTON -->
+
+        <Button
+            android:id="@+id/btnCheckRisk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CHECK RISK"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="25dp"
+            android:textColor="#000000"
+            android:backgroundTint="#FFC107" />
+
+        <!-- RISK RESULT -->
+
+        <TextView
+            android:id="@+id/riskText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Risk Level"
+            android:textColor="#FF5252"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp" />
+
+        <!-- INCIDENT INPUT -->
+
+        <EditText
+            android:id="@+id/incidentInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Report Near Miss"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#777777"
+            android:textSize="18sp"
+            android:backgroundTint="#FFC107"
+            android:layout_marginTop="20dp" />
+
+        <!-- VOICE BUTTON -->
+
+        <Button
+            android:id="@+id/btnVoice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎤 VOICE REPORT"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginTop="15dp" />
+
+        <!-- AI QUESTION INPUT -->
+
+        <EditText
+            android:id="@+id/questionInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ask AI Safety Question"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#777777"
+            android:textSize="18sp"
+            android:backgroundTint="#00FF99"
+            android:layout_marginTop="20dp"/>
+
+        <!-- ASK AI BUTTON -->
+
+        <Button
+            android:id="@+id/btnAskAI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ASK AI"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:backgroundTint="#00FF99"
+            android:layout_marginTop="10dp"/>
+
+        <!-- AI ANSWER -->
+
+        <TextView
+            android:id="@+id/txtAIAnswer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- SAVE BUTTON -->
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SAVE INCIDENT"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"
+            android:textColor="#000000"
+            android:backgroundTint="#FFC107" />
+
+        <!-- OPEN INCIDENT PAGE -->
+
+        <Button
+            android:id="@+id/btnIncidentPage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OPEN INCIDENT PAGE"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"
+            android:textColor="#000000"
+            android:backgroundTint="#FFC107" />
+
+        <!-- OPEN HISTORY PAGE -->
+
+        <Button
+            android:id="@+id/btnHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OPEN HISTORY PAGE"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:backgroundTint="#FFC107"
+            android:layout_marginTop="15dp" />
+
+        <!-- OPEN QUIZ PAGE -->
+
+        <Button
+            android:id="@+id/btnOpenQuiz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DAILY SAFETY QUIZ"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:backgroundTint="#FFC107"
+            android:layout_marginTop="10dp" />
+
+        <!-- SAFETY SCORE -->
+
+        <TextView
+            android:id="@+id/scoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Safety Score: 0"
+            android:textColor="#00FF99"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp" />
+
+        <!-- RECYCLERVIEW -->
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginTop="20dp" />
+
+        <!-- QUIZ TITLE -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DAILY SAFETY QUIZ"
+            android:textColor="#FFC107"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp" />
+
+        <!-- QUESTION -->
+
+        <TextView
+            android:id="@+id/questionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="What protects your head?"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:layout_marginTop="20dp" />
+
+        <!-- RADIO GROUP -->
+
+        <RadioGroup
+            android:id="@+id/radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/option1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gloves"
+                android:textColor="#FFFFFF" />
+
+            <RadioButton
+                android:id="@+id/option2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Helmet"
+                android:textColor="#FFFFFF" />
+
+            <RadioButton
+                android:id="@+id/option3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Shoes"
+                android:textColor="#FFFFFF" />
+
+        </RadioGroup>
+
+        <!-- QUIZ BUTTON -->
+
+        <Button
+            android:id="@+id/btnQuiz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SUBMIT ANSWER"
+            android:backgroundTint="#FFC107"
+            android:textColor="#000000"
+            android:layout_marginTop="15dp" />
+
+        <!-- QUIZ RESULT -->
+
+        <TextView
+            android:id="@+id/quizResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#00FF99"
+            android:textSize="20sp"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
